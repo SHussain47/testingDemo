@@ -1,0 +1,23 @@
+{
+  "name": "testingdemo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SHussain47/testingDemo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SHussain47/testingDemo/issues"
+  },
+  "homepage": "https://github.com/SHussain47/testingDemo#readme",
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
